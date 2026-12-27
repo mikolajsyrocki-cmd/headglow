@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "headglow",
+  "version": "1.0.0",
+  "name": "Head Glow",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.headglow.HeadGlow"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.1", "fabric-api": "*" }
+}
